@@ -5,6 +5,8 @@ vim.pack.add({
   { src = "https://github.com/nvim-telescope/telescope.nvim" },
   -- Dependency for telescope
   { src = "https://github.com/nvim-lua/plenary.nvim" },
+  -- FZY style sorter for telescope
+  { src = "https://github.com/nvim-telescope/telescope-fzy-native.nvim" },
   -- Show colors
   { src = "https://github.com/catgoose/nvim-colorizer.lua" },
   -- Status line
@@ -24,6 +26,7 @@ vim.pack.add({
 })
 
 require("telescope").setup()
+require("telescope").load_extension("fzy_native")
 require("lualine").setup()
 require("nvim-cursorline").setup()
 require("nvim-web-devicons").setup()

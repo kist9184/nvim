@@ -1,6 +1,7 @@
 -- Custom keymaps
 local keymap = vim.keymap.set
 local s = { silent = true }
+local builtin = require("telescope.builtin")
 
 -- Leader key (space)
 vim.g.mapleader = " "
@@ -45,3 +46,15 @@ keymap("n", "<Leader>ex", "<cmd>Lexplore<CR>")
 
 -- Open neogit
 keymap("n", "<Leader>gg", "<cmd>Neogit<CR>")
+
+-- Telescope find files
+keymap("n", "<Leader>ff", builtin.find_files)
+
+-- Telescope find string
+keymap("n", "<Leader>fg", builtin.live_grep)
+
+-- Telescope help tags
+keymap("n", "<Leader>fh", builtin.help_tags)
+
+-- Telescope list buffers
+keymap("n", "<Leader>fb", builtin.buffers)
