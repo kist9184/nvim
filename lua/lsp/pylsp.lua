@@ -1,6 +1,6 @@
 -- Config and activation of python LSP (python-language-server)
 
-vim.lsp.config["python-lsp-server"] = {
+vim.lsp.config["pylsp"] = {
   cmd = {"pylsp" },
   filetypes = { "python" },
   root_markers = {

@@ -8,7 +8,7 @@ require("plugins")
 require("clipboard")
 
 -- Activate LSPs
-require("lsp.lsp")
+require("lsp")
 
 -- Autocommands
 require("autocmds")

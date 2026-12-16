@@ -1,6 +1,6 @@
 -- Config and activation for Lua LSP (lua-language-server)
 
-vim.lsp.config["lua-ls"] = {
+vim.lsp.config["lua_ls"] = {
   cmd = { "lua-language-server" },
   filetypes = { "lua" },
   root_markers = {
@@ -14,7 +14,7 @@ vim.lsp.config["lua-ls"] = {
     "selene.yml",
     ".git"
   },
-  diagnostics = {
-    globals = { "vim" }
+  settings = {
+    Lua = { diagnostics = { globals = { "vim" } } }
   }
 }
