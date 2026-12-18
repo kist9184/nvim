@@ -1,7 +1,7 @@
 -- Config and activation for C++ LSP (clangd)
 
 vim.lsp.config["clangd"] = {
-  cmd = { "clangd" },
+  cmd = { "clangd",  "--query-driver=/usr/bin/c++" },
   filetypes = {
     "cpp",
     "c",
