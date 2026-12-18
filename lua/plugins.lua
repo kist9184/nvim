@@ -27,6 +27,7 @@ vim.pack.add({
 
 require("telescope").setup()
 require("telescope").load_extension("fzy_native")
+require("colorizer").setup();
 require("lualine").setup()
 require("nvim-cursorline").setup()
 require("nvim-web-devicons").setup()
