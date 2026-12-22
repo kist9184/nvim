@@ -22,9 +22,9 @@ opt.expandtab = true
 -- Set tab width to 2 spaces
 opt.tabstop = 4
 -- Tab width when editing
-opt.softtabstop = 2
+opt.softtabstop = 4
 -- Tab width for autoindent
-opt.shiftwidth = 2
+opt.shiftwidth = 4
 -- Round indent to multiple of shiftwidth
 opt.shiftround = true
 -- Show whitespace
@@ -52,7 +52,9 @@ opt.showcmd = true
 -- Use autocomplete
 vim.o.autocomplete = true
 -- Always show autocomplete
-opt.completeopt = "menu,menuone,noselect,noinsert,popup"
+opt.completeopt = "menu,menuone,popup,noinsert"
+-- Activate inline completion
+vim.lsp.inline_completion.enable(true)
 -- Use long listing view for netrw
 vim.g.netrw_liststyle = 1
 -- Sort files by size in netrw
